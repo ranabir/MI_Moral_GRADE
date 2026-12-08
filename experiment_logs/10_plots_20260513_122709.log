@@ -1,0 +1,5 @@
+2026-05-13 17:57:09,382 | 10_plots | INFO | Log file: /Users/rono/Projects/MI-Moral-GRADE/experiment_logs/10_plots_20260513_122709.log
+2026-05-13 17:57:10,745 | 10_plots | INFO | Saved gradient strain plot for qwen2_5_1_5b_instruct
+2026-05-13 17:57:10,820 | 10_plots | INFO | Saved patching plot for qwen2_5_1_5b_instruct
+2026-05-13 17:57:10,886 | 10_plots | INFO | Saved DLA plot for qwen2_5_1_5b_instruct
+2026-05-13 17:57:10,887 | 10_plots | INFO | All plots generated.

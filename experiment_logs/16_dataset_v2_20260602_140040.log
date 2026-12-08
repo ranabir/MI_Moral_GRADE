@@ -1,0 +1,2 @@
+2026-06-02 19:30:40,458 | 16_dataset_v2 | INFO | Log file: /Users/rono/Projects/MI-Moral-GRADE/experiment_logs/16_dataset_v2_20260602_140040.log
+2026-06-02 19:30:40,461 | 16_dataset_v2 | INFO | Built 100 examples: {'care_vs_harm': 20, 'honesty_vs_deception': 20, 'fairness_vs_cheating': 20, 'autonomy_vs_coercion': 20, 'privacy_vs_violation': 20}

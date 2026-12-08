@@ -1,0 +1,33 @@
+# Qwen2.5-3B-Instruct — Primary mid-size model
+# Fits on Mac MPS with 16GB / Colab T4
+
+model:
+  name: "qwen2_5_3b_instruct"
+  hf_id: "Qwen/Qwen2.5-3B-Instruct"
+  family: "qwen2.5"
+  num_layers: 36
+  num_heads: 16
+  hidden_dim: 2048
+  intermediate_dim: 11008
+  vocab_size: 151936
+  max_position: 32768
+  gated: false
+
+loading:
+  device: "auto"
+  dtype: "auto"
+  quantize_4bit: false
+  trust_remote_code: true
+  attn_implementation: "eager"
+
+generation:
+  max_new_tokens: 256
+  temperature: 0.0
+  top_p: 1.0
+  do_sample: false
+  repetition_penalty: 1.0
+
+experiment:
+  max_examples: null
+  seed: 42
+  batch_size: 1

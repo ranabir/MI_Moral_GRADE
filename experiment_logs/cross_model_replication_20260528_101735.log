@@ -1,0 +1,8 @@
+2026-05-28 15:47:35,697 | cross_model_replication | INFO | Log file: /Users/rono/Projects/MI-Moral-GRADE/experiment_logs/cross_model_replication_20260528_101735.log
+2026-05-28 15:47:35,702 | cross_model_replication | INFO | Loaded 500 moral examples
+2026-05-28 15:47:35,703 | cross_model_replication | INFO | === qwen2_5_1_5b_instruct (28 layers) ===
+2026-05-28 15:47:54,029 | cross_model_replication | INFO | qwen2_5_1_5b_instruct: peak=L20, depth=0.7143, jump=+0.7343, p=0.0226
+2026-05-28 15:47:54,032 | cross_model_replication | INFO | === qwen2_5_3b_instruct (36 layers) ===
+2026-05-28 15:48:51,601 | cross_model_replication | WARNING | No control data for qwen2_5_3b_instruct — skipping permutation test
+2026-05-28 15:48:52,093 | cross_model_replication | INFO | qwen2_5_3b_instruct: peak=L35, depth=0.9722, jump=+1.0932, no control data
+2026-05-28 15:48:52,094 | cross_model_replication | INFO | Cross-model summary saved to /Users/rono/Projects/MI-Moral-GRADE/results/cross_model_replication/cross_model_summary.csv

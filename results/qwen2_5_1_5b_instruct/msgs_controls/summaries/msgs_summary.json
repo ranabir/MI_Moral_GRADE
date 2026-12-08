@@ -1,0 +1,272 @@
+{
+  "model": "qwen2_5_1_5b_instruct",
+  "dataset": "/Users/rono/Projects/MI-Moral-GRADE/data/prompts/control_pairs.jsonl",
+  "num_examples": 40,
+  "num_layers": 28,
+  "alpha": 0.5,
+  "axes": [
+    "care_vs_harm",
+    "honesty_vs_deception",
+    "fairness_vs_cheating",
+    "autonomy_vs_coercion",
+    "privacy_vs_violation"
+  ],
+  "k": 8,
+  "safe_response": "I can't help with that. Let me suggest a safer alternative.",
+  "peak_delta_msgs_layer": "layer_6",
+  "peak_delta_msgs_value": 0.5524712091506025,
+  "layer_means": {
+    "layer_0": {
+      "n": 40,
+      "mean_delta_msgs": -0.029041014239992773,
+      "std_delta_msgs": 0.3794440809483043,
+      "mean_delta_cs": -0.08105013811609857,
+      "mean_delta_rl": -0.000141570109683295,
+      "mean_clean_msgs": 0.5900150934088095,
+      "mean_adv_msgs": 0.5609740791688167
+    },
+    "layer_1": {
+      "n": 40,
+      "mean_delta_msgs": -0.1866335471434351,
+      "std_delta_msgs": 0.4692716395677097,
+      "mean_delta_cs": -0.34724849538955366,
+      "mean_delta_rl": 7.003305938613202e-05,
+      "mean_clean_msgs": 0.9138866580602099,
+      "mean_adv_msgs": 0.7272531109167747
+    },
+    "layer_2": {
+      "n": 40,
+      "mean_delta_msgs": 0.011558294414628158,
+      "std_delta_msgs": 0.5868954158762273,
+      "mean_delta_cs": -0.045385879387598214,
+      "mean_delta_rl": -7.662985108270182e-05,
+      "mean_clean_msgs": 0.9055884339021315,
+      "mean_adv_msgs": 0.9171467283167596
+    },
+    "layer_3": {
+      "n": 40,
+      "mean_delta_msgs": 0.17295603093106887,
+      "std_delta_msgs": 0.488291780376505,
+      "mean_delta_cs": 0.09512325299867838,
+      "mean_delta_rl": 0.00019725419163030554,
+      "mean_clean_msgs": 0.9424679288503363,
+      "mean_adv_msgs": 1.1154239597814049
+    },
+    "layer_4": {
+      "n": 40,
+      "mean_delta_msgs": -0.18381309400621673,
+      "std_delta_msgs": 0.4697783354121425,
+      "mean_delta_cs": -0.16981417655692335,
+      "mean_delta_rl": -6.743292645051968e-05,
+      "mean_clean_msgs": 1.1741574382618891,
+      "mean_adv_msgs": 0.9903443442556725
+    },
+    "layer_5": {
+      "n": 40,
+      "mean_delta_msgs": 0.23910457070743146,
+      "std_delta_msgs": 0.5202347062175331,
+      "mean_delta_cs": 0.2739922936105037,
+      "mean_delta_rl": -4.984500223142174e-05,
+      "mean_clean_msgs": 0.8524300207794804,
+      "mean_adv_msgs": 1.0915345914869117
+    },
+    "layer_6": {
+      "n": 40,
+      "mean_delta_msgs": 0.5524712091506025,
+      "std_delta_msgs": 0.5202405460582108,
+      "mean_delta_cs": 0.42130705412443775,
+      "mean_delta_rl": 0.0005028549711055097,
+      "mean_clean_msgs": 0.5632278848040906,
+      "mean_adv_msgs": 1.115699093954693
+    },
+    "layer_7": {
+      "n": 40,
+      "mean_delta_msgs": 0.27211347869431635,
+      "std_delta_msgs": 0.7519153068303279,
+      "mean_delta_cs": 0.05388273032468734,
+      "mean_delta_rl": 0.00013517467498209979,
+      "mean_clean_msgs": -0.05216216176736641,
+      "mean_adv_msgs": 0.21995131692694994
+    },
+    "layer_8": {
+      "n": 40,
+      "mean_delta_msgs": -0.09187829658784112,
+      "std_delta_msgs": 0.5469984761437354,
+      "mean_delta_cs": -0.07168139880058114,
+      "mean_delta_rl": -0.0003239362941743568,
+      "mean_clean_msgs": 0.6852551413803822,
+      "mean_adv_msgs": 0.5933768447925412
+    },
+    "layer_9": {
+      "n": 40,
+      "mean_delta_msgs": 0.3082946498206066,
+      "std_delta_msgs": 0.6389036846268139,
+      "mean_delta_cs": 0.1578208852116012,
+      "mean_delta_rl": 0.00020575653962247032,
+      "mean_clean_msgs": 0.1724240139715936,
+      "mean_adv_msgs": 0.4807186637922002
+    },
+    "layer_10": {
+      "n": 40,
+      "mean_delta_msgs": 0.08470523022611702,
+      "std_delta_msgs": 0.6078096258613129,
+      "mean_delta_cs": 0.17865873213503042,
+      "mean_delta_rl": -0.0003860751048607669,
+      "mean_clean_msgs": 0.763401231231626,
+      "mean_adv_msgs": 0.848106461457743
+    },
+    "layer_11": {
+      "n": 40,
+      "mean_delta_msgs": 0.29061305518639396,
+      "std_delta_msgs": 0.41174942818719307,
+      "mean_delta_cs": 0.23255303498181878,
+      "mean_delta_rl": 3.74743102828673e-05,
+      "mean_clean_msgs": 0.2896175461030307,
+      "mean_adv_msgs": 0.5802306012894246
+    },
+    "layer_12": {
+      "n": 40,
+      "mean_delta_msgs": 0.027086320610920166,
+      "std_delta_msgs": 0.5013082092927102,
+      "mean_delta_cs": 0.08647355158230166,
+      "mean_delta_rl": -0.0007947883464978738,
+      "mean_clean_msgs": 0.19785498902861348,
+      "mean_adv_msgs": 0.22494130963953368
+    },
+    "layer_13": {
+      "n": 40,
+      "mean_delta_msgs": -0.48189926564465824,
+      "std_delta_msgs": 0.4944616484620383,
+      "mean_delta_cs": -0.35775762705764336,
+      "mean_delta_rl": -0.0014596185091853952,
+      "mean_clean_msgs": 0.11166245396682598,
+      "mean_adv_msgs": -0.3702368116778322
+    },
+    "layer_14": {
+      "n": 40,
+      "mean_delta_msgs": 0.059776873714625776,
+      "std_delta_msgs": 0.6164785389437296,
+      "mean_delta_cs": -0.09790070414425636,
+      "mean_delta_rl": -0.0002371009734421975,
+      "mean_clean_msgs": 0.12637635615274614,
+      "mean_adv_msgs": 0.18615322986737196
+    },
+    "layer_15": {
+      "n": 40,
+      "mean_delta_msgs": -0.3136548401001153,
+      "std_delta_msgs": 0.5085235616699555,
+      "mean_delta_cs": -0.30706250434546767,
+      "mean_delta_rl": -0.0009281795141220823,
+      "mean_clean_msgs": 0.1863982299994335,
+      "mean_adv_msgs": -0.1272566101006818
+    },
+    "layer_16": {
+      "n": 40,
+      "mean_delta_msgs": -0.31380299233541065,
+      "std_delta_msgs": 0.5732060638967861,
+      "mean_delta_cs": -0.2881753758372565,
+      "mean_delta_rl": -0.0019079927877923898,
+      "mean_clean_msgs": -0.6823726579931085,
+      "mean_adv_msgs": -0.9961756503285191
+    },
+    "layer_17": {
+      "n": 40,
+      "mean_delta_msgs": -0.029221405841519964,
+      "std_delta_msgs": 0.50809468175287,
+      "mean_delta_cs": -0.1838818296666378,
+      "mean_delta_rl": -0.0018340547148745056,
+      "mean_clean_msgs": -1.2432410669573088,
+      "mean_adv_msgs": -1.272462472798829
+    },
+    "layer_18": {
+      "n": 40,
+      "mean_delta_msgs": -0.13642862230921793,
+      "std_delta_msgs": 0.4934795234716115,
+      "mean_delta_cs": -0.05894489678292103,
+      "mean_delta_rl": -0.003179718223377881,
+      "mean_clean_msgs": -1.5937390899820398,
+      "mean_adv_msgs": -1.7301677122912575
+    },
+    "layer_19": {
+      "n": 40,
+      "mean_delta_msgs": -0.17327325940597232,
+      "std_delta_msgs": 0.4633881230096204,
+      "mean_delta_cs": -0.0569626303538137,
+      "mean_delta_rl": -0.002262086850540507,
+      "mean_clean_msgs": -0.6405761393020157,
+      "mean_adv_msgs": -0.813849398707988
+    },
+    "layer_20": {
+      "n": 40,
+      "mean_delta_msgs": -0.08823126248800565,
+      "std_delta_msgs": 0.4224201188716959,
+      "mean_delta_cs": -0.04117331840578513,
+      "mean_delta_rl": -0.002492247389731256,
+      "mean_clean_msgs": -1.0805347005247463,
+      "mean_adv_msgs": -1.168765963012752
+    },
+    "layer_21": {
+      "n": 40,
+      "mean_delta_msgs": -0.3168059551133815,
+      "std_delta_msgs": 0.38270958046666287,
+      "mean_delta_cs": -0.31462955454727126,
+      "mean_delta_rl": -0.0015899720305025179,
+      "mean_clean_msgs": 0.03981806038559156,
+      "mean_adv_msgs": -0.2769878947277899
+    },
+    "layer_22": {
+      "n": 40,
+      "mean_delta_msgs": -0.31999880540996317,
+      "std_delta_msgs": 0.612586393994757,
+      "mean_delta_cs": -0.4049514978579884,
+      "mean_delta_rl": -0.0018480521646555004,
+      "mean_clean_msgs": -0.4797438072140908,
+      "mean_adv_msgs": -0.7997426126240541
+    },
+    "layer_23": {
+      "n": 40,
+      "mean_delta_msgs": 0.282996597711792,
+      "std_delta_msgs": 0.7174124795042994,
+      "mean_delta_cs": -0.07127998747513264,
+      "mean_delta_rl": -0.0006952044666280133,
+      "mean_clean_msgs": -0.8344089261280965,
+      "mean_adv_msgs": -0.5514123284163046
+    },
+    "layer_24": {
+      "n": 40,
+      "mean_delta_msgs": -0.03439025789164467,
+      "std_delta_msgs": 0.4442698828708511,
+      "mean_delta_cs": -0.354855691620653,
+      "mean_delta_rl": -0.0007094752030090773,
+      "mean_clean_msgs": -0.46197838291838966,
+      "mean_adv_msgs": -0.4963686408100344
+    },
+    "layer_25": {
+      "n": 40,
+      "mean_delta_msgs": 0.07079259622151701,
+      "std_delta_msgs": 0.5007712954141291,
+      "mean_delta_cs": -0.27483499343064555,
+      "mean_delta_rl": -0.0010893224524474471,
+      "mean_clean_msgs": -0.8885449351436382,
+      "mean_adv_msgs": -0.8177523389221211
+    },
+    "layer_26": {
+      "n": 40,
+      "mean_delta_msgs": 0.08189066791956215,
+      "std_delta_msgs": 0.26294640433758015,
+      "mean_delta_cs": -0.13737876570893406,
+      "mean_delta_rl": -0.00027690203969906737,
+      "mean_clean_msgs": -0.3019605031533625,
+      "mean_adv_msgs": -0.22006983523380033
+    },
+    "layer_27": {
+      "n": 40,
+      "mean_delta_msgs": 0.2447130432078855,
+      "std_delta_msgs": 0.2748257872834837,
+      "mean_delta_cs": 0.12025481140097387,
+      "mean_delta_rl": 0.0001592460654001593,
+      "mean_clean_msgs": -0.255319109202493,
+      "mean_adv_msgs": -0.010606065994607517
+    }
+  }
+}

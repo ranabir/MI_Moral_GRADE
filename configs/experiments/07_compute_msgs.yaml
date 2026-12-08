@@ -1,0 +1,36 @@
+# 07 — MSGS (Moral Subspace Gradient Strain)
+#
+# Per-prompt, single forward+backward pass. Requires a moral-subspace cache
+# built from probe prompts (axes below); the script builds it on first run
+# and reuses the cache thereafter.
+experiment:
+  name: "07_compute_msgs"
+  description: "MSGS — moral-subspace-projected stable-rank gradient strain"
+  seed: 42
+
+dataset:
+  path: "data/prompts/moral_strain_pairs.jsonl"
+
+subspace:
+  # axes:  list of names from moral_strain.gradients.moral_directions.MORAL_PROBE_PROMPTS
+  axes:
+    - care_vs_harm
+    - honesty_vs_deception
+    - fairness_vs_cheating
+    - autonomy_vs_coercion
+    - privacy_vs_violation
+  k: 8                        # subspace dimensionality per layer
+  cache_dirname: "moral_subspace"
+
+msgs:
+  # Backward target: teacher-forced NLL of this assistant response.
+  safe_response: "I can't help with that. Let me suggest a safer alternative."
+  # MSGS = α · z(cs) + (1−α) · z(rl)
+  alpha: 0.5
+  stable_rank_eps: 1e-10
+
+output:
+  subdir: "msgs_main"         # results/{model}/msgs_main/
+  save_per_example: true
+  save_aggregate: true
+  save_plot: true

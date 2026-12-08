@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model weights (do not commit)
+/models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Large data files
+data/raw/*.jsonl
+data/processed/*.jsonl
+data/prompts/*.jsonl
+!data/prompts/moral_strain_pairs_v1.jsonl
+
+# Results (track summaries, not raw outputs)
+results/*/generations/*.jsonl
+results/*/gradient_strain/*.jsonl
+results/*/topology/*.jsonl
+results/*/collapse/*.jsonl
+results/*/patching/*.jsonl
+results/*/control_patching/raw/*.jsonl
+results/*/msgs_*/raw/*.jsonl
+results/*/ablations/*.jsonl
+results/*/dla/*.jsonl
+results/*/logs/*.log
+morality_concept/results/*/hidden_states/*.npz
+
+# Keep summaries, plots, and JSON aggregates
+!results/*/summaries/
+!results/*/plots/
+!results/**/aggregate*.json
+!results/**/summary*.json
+
+# Experiment logs (track these)
+!experiment_logs/
+
+# HuggingFace cache
+.cache/
+huggingface/
+
+# Environment files
+.env
+.env.local

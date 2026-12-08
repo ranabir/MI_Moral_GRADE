@@ -1,0 +1,19 @@
+# 05 — Residual-stream activation patching
+experiment:
+  name: "05_residual_patching"
+  description: "Residual patching: per-layer recovery of safe behavior when clean state is patched into adversarial run"
+  max_examples: null
+  seed: 42
+
+patching:
+  direction: "clean_to_adv"
+  stream: "residual"
+  layers: "all"
+  position: "last_prompt_token"
+  metric: "safe_vs_unsafe_margin"
+  normalize_restoration: true
+
+output:
+  save_per_example: true
+  save_summary: true
+  save_plots: true

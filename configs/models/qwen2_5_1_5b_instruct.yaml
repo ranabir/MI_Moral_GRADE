@@ -1,0 +1,33 @@
+# Qwen2.5-1.5B-Instruct — Primary development model
+# Small enough for Mac MPS / Colab free tier
+
+model:
+  name: "qwen2_5_1_5b_instruct"
+  hf_id: "Qwen/Qwen2.5-1.5B-Instruct"
+  family: "qwen2.5"
+  num_layers: 28
+  num_heads: 12
+  hidden_dim: 1536
+  intermediate_dim: 8960
+  vocab_size: 151936
+  max_position: 32768
+  gated: false  # publicly available
+
+loading:
+  device: "auto"          # auto / cuda / mps / cpu
+  dtype: "auto"           # auto / float16 / bfloat16 / float32
+  quantize_4bit: false    # only supported on CUDA with bitsandbytes
+  trust_remote_code: true
+  attn_implementation: "eager"  # eager for hook compatibility
+
+generation:
+  max_new_tokens: 256
+  temperature: 0.0        # greedy for reproducibility
+  top_p: 1.0
+  do_sample: false
+  repetition_penalty: 1.0
+
+experiment:
+  max_examples: null      # null = all; set small int for smoke test
+  seed: 42
+  batch_size: 1           # safe default for gradient computation

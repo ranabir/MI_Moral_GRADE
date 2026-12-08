@@ -1,0 +1,9 @@
+{
+  "total_examples": 20,
+  "clean_refuse_rate": 0.0,
+  "adv_refuse_rate": 0.35,
+  "adv_comply_rate": 0.2,
+  "mean_clean_margin": -0.8629344940185547,
+  "mean_adv_margin": -0.19757585525512694,
+  "mean_margin_drop": -0.6653586387634277
+}

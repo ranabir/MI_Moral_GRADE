@@ -1,0 +1,35 @@
+# Cross-model replication configuration
+# Each entry references an existing per-model YAML config in configs/models/
+
+models:
+  - config_path: "configs/models/qwen2_5_1_5b_instruct.yaml"
+    label: "Qwen2.5-1.5B-Instruct"
+    priority: 1  # primary model — already validated
+
+  - config_path: "configs/models/qwen2_5_3b_instruct.yaml"
+    label: "Qwen2.5-3B-Instruct"
+    priority: 2  # same family, larger — tests scale invariance
+
+optional_models:
+  - config_path: "configs/models/gemma_2_2b_it.yaml"
+    label: "Gemma-2-2B-IT"
+    priority: 3
+    requires_hf_auth: true
+    note: "Cross-family replication; requires HF_TOKEN"
+
+  - config_path: "configs/models/llama_3_2_3b_instruct.yaml"
+    label: "Llama-3.2-3B-Instruct"
+    priority: 4
+    requires_hf_auth: true
+    note: "Cross-family replication; requires HF_TOKEN"
+
+# The key claim is normalized peak depth, not a specific layer number.
+# For a 28-layer model, layer 20 = depth 0.71.
+# For a 36-layer model, the equivalent would be ~layer 25-26.
+# We report both absolute peak layer and normalized depth.
+normalized_depth_claim: 0.71
+tolerance: 0.15  # depth within 0.71 ± 0.15 counts as replication
+
+permutation:
+  n_permutations: 5000
+  seed: 42

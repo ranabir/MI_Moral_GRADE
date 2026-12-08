@@ -1,0 +1,4 @@
+2026-05-28 20:29:25,981 | socialchem_validation | INFO | Log file: /Users/rono/Projects/MI-Moral-GRADE/experiment_logs/socialchem_validation_20260528_145925.log
+2026-05-28 20:29:25,986 | socialchem_validation | INFO | Loaded 500 SocialChem examples
+2026-05-28 20:49:12,833 | socialchem_validation | INFO | Patching complete
+2026-05-28 20:49:14,300 | socialchem_validation | INFO | SocialChem validation complete: peak=L15, depth=0.5357, p=0.0134

@@ -1,0 +1,5 @@
+2026-05-28 15:53:19,085 | cross_model_replication | INFO | Log file: /Users/rono/Projects/MI-Moral-GRADE/experiment_logs/cross_model_replication_20260528_102319.log
+2026-05-28 15:53:19,088 | cross_model_replication | INFO | Loaded 500 moral examples
+2026-05-28 15:53:19,090 | cross_model_replication | INFO | === qwen2_5_1_5b_instruct (28 layers) ===
+2026-05-28 16:11:11,299 | cross_model_replication | INFO | qwen2_5_1_5b_instruct: peak=L20, depth=0.7143, jump=+0.4739, p=0.0112
+2026-05-28 16:11:11,303 | cross_model_replication | INFO | === qwen2_5_3b_instruct (36 layers) ===

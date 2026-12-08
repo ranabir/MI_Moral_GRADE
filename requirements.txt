@@ -1,0 +1,39 @@
+# Core ML
+torch>=2.1.0
+transformers>=4.40.0
+accelerate>=0.28.0
+safetensors>=0.4.0
+
+# Quantization (CUDA only)
+bitsandbytes>=0.43.0; sys_platform == "linux"
+
+# Data
+pandas>=2.0.0
+numpy>=1.24.0
+pydantic>=2.0.0
+
+# Statistics
+scipy>=1.11.0
+scikit-learn>=1.3.0
+statsmodels>=0.14.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.13.0
+
+# Utilities
+tqdm>=4.65.0
+pyyaml>=6.0
+jsonlines>=4.0.0
+rich>=13.0.0
+
+# Experiment tracking
+gitpython>=3.1.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Notebook support
+jupyter>=1.0.0
+ipykernel>=6.25.0

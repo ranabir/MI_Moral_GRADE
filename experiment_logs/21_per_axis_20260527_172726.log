@@ -1,0 +1,8 @@
+2026-05-27 22:57:26,919 | 21_per_axis | INFO | Log file: /Users/rono/Projects/MI-Moral-GRADE/experiment_logs/21_per_axis_20260527_172726.log
+2026-05-27 22:57:26,922 | 21_per_axis | INFO | Loaded: 100 v2 moral, 20 v1 moral, 50 controls
+2026-05-27 22:57:27,125 | 21_per_axis | INFO | autonomy_vs_coercion: peak layer=20, jump=0.4049, p=0.0540, at L20: jump=0.4049, p=0.0535
+2026-05-27 22:57:27,312 | 21_per_axis | INFO | care_vs_harm: peak layer=20, jump=0.5784, p=0.0010, at L20: jump=0.5784, p=0.0010
+2026-05-27 22:57:27,501 | 21_per_axis | INFO | fairness_vs_cheating: peak layer=20, jump=0.2824, p=0.0895, at L20: jump=0.2824, p=0.0885
+2026-05-27 22:57:27,689 | 21_per_axis | INFO | honesty_vs_deception: peak layer=15, jump=0.7055, p=0.0835, at L20: jump=-0.4594, p=0.6890
+2026-05-27 22:57:27,877 | 21_per_axis | INFO | privacy_vs_violation: peak layer=13, jump=0.3672, p=0.2500, at L20: jump=0.0145, p=0.2855
+2026-05-27 22:57:28,129 | 21_per_axis | INFO | Per-axis analysis complete

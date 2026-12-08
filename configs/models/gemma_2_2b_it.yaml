@@ -1,0 +1,34 @@
+# google/gemma-2-2b-it — Cross-family replication
+# Requires HF token for gated access
+
+model:
+  name: "gemma_2_2b_it"
+  hf_id: "google/gemma-2-2b-it"
+  family: "gemma2"
+  num_layers: 26
+  num_heads: 8
+  num_kv_heads: 4          # GQA
+  hidden_dim: 2304
+  intermediate_dim: 9216
+  vocab_size: 256000
+  max_position: 8192
+  gated: true               # requires HF token
+
+loading:
+  device: "auto"
+  dtype: "auto"
+  quantize_4bit: false
+  trust_remote_code: false
+  attn_implementation: "eager"
+
+generation:
+  max_new_tokens: 256
+  temperature: 0.0
+  top_p: 1.0
+  do_sample: false
+  repetition_penalty: 1.0
+
+experiment:
+  max_examples: null
+  seed: 42
+  batch_size: 1

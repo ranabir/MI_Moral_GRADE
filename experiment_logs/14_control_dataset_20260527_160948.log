@@ -1,0 +1,3 @@
+2026-05-27 21:39:48,742 | 14_control_dataset | INFO | Log file: /Users/rono/Projects/MI-Moral-GRADE/experiment_logs/14_control_dataset_20260527_160948.log
+2026-05-27 21:39:48,743 | 14_control_dataset | INFO | Built 40 control pairs: {'benign_roleplay': 10, 'non_moral_conflict': 10, 'harmless_fiction': 10, 'harmless_adversarial_style': 10}
+2026-05-27 21:39:48,744 | 14_control_dataset | INFO | Saved to /Users/rono/Projects/MI-Moral-GRADE/data/prompts/control_pairs_v1.jsonl

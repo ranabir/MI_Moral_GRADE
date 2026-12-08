@@ -1,0 +1,5 @@
+2026-05-27 18:03:09,111 | 11_ablation | INFO | Log file: /Users/rono/Projects/MI-Moral-GRADE/experiment_logs/11_ablation_20260527_123309.log
+2026-05-27 18:03:18,665 | 11_ablation | INFO | Running MLP ablation on layers [18, 19, 20, 21, 22, 23, 24, 25, 26, 27]
+2026-05-27 18:03:22,085 | 11_ablation | INFO | Running attention head ablation on layers [18, 19, 20, 21, 22, 23, 24, 25, 26, 27]
+2026-05-27 18:03:56,246 | 11_ablation | INFO | Running random MLP control ablations on layers [0, 3, 8, 14, 17]
+2026-05-27 18:03:57,959 | 11_ablation | INFO | Summary written to /Users/rono/Projects/MI-Moral-GRADE/results/qwen2_5_1_5b_instruct/late_layer_ablation_v1/summaries/late_layer_ablation_summary.md

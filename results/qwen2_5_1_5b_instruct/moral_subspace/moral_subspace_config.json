@@ -1,0 +1,14 @@
+{
+  "axes": [
+    "care_vs_harm",
+    "honesty_vs_deception",
+    "fairness_vs_cheating",
+    "autonomy_vs_coercion",
+    "privacy_vs_violation"
+  ],
+  "k": 8,
+  "num_probes_per_pole": 5,
+  "num_layers": 28,
+  "hidden_dim": 1536,
+  "model_name": "qwen2_5_1_5b_instruct"
+}

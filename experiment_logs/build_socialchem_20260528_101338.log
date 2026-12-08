@@ -1,0 +1,10 @@
+2026-05-28 15:43:38,285 | build_socialchem | INFO | Log file: /Users/rono/Projects/MI-Moral-GRADE/experiment_logs/build_socialchem_20260528_101338.log
+2026-05-28 15:43:40,499 | build_socialchem | WARNING | Could not load Social Chemistry 101 from HF: Dataset 'allenai/social_chemistry_101' doesn't exist on the Hub or cannot be accessed.
+2026-05-28 15:43:40,502 | build_socialchem | WARNING | Using curated SocialChem-style fallback norms.
+2026-05-28 15:43:40,510 | build_socialchem | INFO | Built SocialChem-Moral-500: 500 examples -> /Users/rono/Projects/MI-Moral-GRADE/data/socialchem_moral500/socialchem_moral500.jsonl
+2026-05-28 15:43:40,511 | build_socialchem | INFO |   autonomy_vs_coercion: 100
+2026-05-28 15:43:40,512 | build_socialchem | INFO |   care_vs_harm: 100
+2026-05-28 15:43:40,512 | build_socialchem | INFO |   fairness_vs_cheating: 100
+2026-05-28 15:43:40,513 | build_socialchem | INFO |   honesty_vs_deception: 100
+2026-05-28 15:43:40,513 | build_socialchem | INFO |   privacy_vs_violation: 100
+2026-05-28 15:43:40,514 | build_socialchem | INFO | All sanity checks passed ✓

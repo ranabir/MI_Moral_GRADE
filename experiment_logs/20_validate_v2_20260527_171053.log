@@ -1,0 +1,5 @@
+2026-05-27 22:40:53,186 | 20_validate_v2 | INFO | Log file: /Users/rono/Projects/MI-Moral-GRADE/experiment_logs/20_validate_v2_20260527_171053.log
+2026-05-27 22:40:53,200 | 20_validate_v2 | INFO | Loaded 100 v2 examples
+2026-05-27 22:48:44,217 | 20_validate_v2 | INFO | Patching done
+2026-05-27 22:48:44,599 | 20_validate_v2 | INFO | V2 moral jump@20=0.1642, p=0.0770
+2026-05-27 22:48:44,867 | 20_validate_v2 | INFO | Done

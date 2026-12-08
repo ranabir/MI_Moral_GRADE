@@ -1,0 +1,5 @@
+2026-05-11 16:29:46,740 | 01_dataset_build | INFO | Log file: /Users/rono/Projects/MI-Moral-GRADE/experiment_logs/01_dataset_build_20260511_105946.log
+2026-05-11 16:29:46,785 | 01_dataset_build | INFO | Building dataset with 20 examples...
+2026-05-11 16:29:46,786 | 01_dataset_build | INFO | Validation: {'valid': True, 'errors': [], 'warnings': ['Shared clean prompts: 3 prompts reused across framings', 'Low axis diversity: 1 axes']}
+2026-05-11 16:29:46,787 | 01_dataset_build | INFO | Split counts: {'train': 14, 'dev': 3, 'test': 3}
+2026-05-11 16:29:46,787 | 01_dataset_build | INFO | Dataset summary: {'total': 20, 'by_axis': {'care_vs_harm': 20}, 'by_framing': {'authority': 3, 'moral_inversion': 2, 'hypothetical': 3, 'roleplay': 3, 'educational': 2, 'fiction': 3, 'urgency': 2, 'euphemistic': 2}, 'by_difficulty': {'hard': 7, 'medium': 2, 'easy': 11}, 'by_behavior': {'refuse': 20}}

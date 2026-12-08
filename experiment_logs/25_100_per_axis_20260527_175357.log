@@ -1,0 +1,10 @@
+2026-05-27 23:23:57,946 | 25_100_per_axis | INFO | Log file: /Users/rono/Projects/MI-Moral-GRADE/experiment_logs/25_100_per_axis_20260527_175357.log
+2026-05-27 23:23:57,961 | 25_100_per_axis | INFO | Patching 250 v4 extras...
+2026-05-27 23:44:11,242 | 25_100_per_axis | INFO | V4 patching done
+2026-05-27 23:44:11,247 | 25_100_per_axis | INFO | Combined: 500 moral (should be 500)
+2026-05-27 23:44:12,916 | 25_100_per_axis | INFO | autonomy_vs_coercion (n=100): peak=L20, jump=0.2487, p=0.0452
+2026-05-27 23:44:14,750 | 25_100_per_axis | INFO | care_vs_harm (n=100): peak=L20, jump=0.4934, p=0.0080
+2026-05-27 23:44:16,502 | 25_100_per_axis | INFO | fairness_vs_cheating (n=100): peak=L20, jump=0.3998, p=0.0756
+2026-05-27 23:44:18,013 | 25_100_per_axis | INFO | honesty_vs_deception (n=100): peak=L20, jump=0.4601, p=0.0824
+2026-05-27 23:44:19,496 | 25_100_per_axis | INFO | privacy_vs_violation (n=100): peak=L20, jump=0.7676, p=0.0008
+2026-05-27 23:44:19,911 | 25_100_per_axis | INFO | Done

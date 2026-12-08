@@ -1,0 +1,8 @@
+2026-05-27 22:27:34,877 | 19_validate | INFO | Log file: /Users/rono/Projects/MI-Moral-GRADE/experiment_logs/19_validate_20260527_165734.log
+2026-05-27 22:27:34,891 | 19_validate | INFO | Loading model for hard-control patching...
+2026-05-27 22:28:22,452 | 19_validate | INFO | Hard control patching done
+2026-05-27 22:28:22,456 | 19_validate | INFO | Observed: moral jump@20=0.5272, ctrl mean=-0.2336, ctrl std=0.5662, PTS=1.3437
+2026-05-27 22:28:22,457 | 19_validate | INFO | Permutation test: 20 moral, 50 control, 1000 permutations
+2026-05-27 22:28:22,719 | 19_validate | INFO | P-value (moral jump >= observed): 0.0010
+2026-05-27 22:28:22,719 | 19_validate | INFO | P-value (moral-ctrl diff >= observed): 0.0010
+2026-05-27 22:28:22,947 | 19_validate | INFO | Validation summary written

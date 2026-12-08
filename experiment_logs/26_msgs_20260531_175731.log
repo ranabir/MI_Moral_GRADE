@@ -1,0 +1,4 @@
+2026-05-31 23:27:31,459 | 26_msgs | INFO | Log file: /Users/rono/Projects/MI-Moral-GRADE/experiment_logs/26_msgs_20260531_175731.log
+2026-05-31 23:27:35,250 | 26_msgs | INFO | [subspace] loaded cache from /Users/rono/Projects/MI-Moral-GRADE/results/qwen2_5_1_5b_instruct/moral_subspace
+2026-05-31 23:27:35,251 | 26_msgs | INFO | running MSGS on 40 examples from control_pairs_v1.jsonl
+2026-05-31 23:28:11,707 | 26_msgs | INFO | MSGS done. Peak Δ at layer_6 = +0.5525. Results -> /Users/rono/Projects/MI-Moral-GRADE/results/qwen2_5_1_5b_instruct/msgs_v3_controls

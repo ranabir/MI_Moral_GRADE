@@ -1,0 +1,3 @@
+2026-05-27 22:12:32,630 | 18_mrs_v2 | INFO | Log file: /Users/rono/Projects/MI-Moral-GRADE/experiment_logs/18_mrs_v2_20260527_164232.log
+2026-05-27 22:12:32,689 | 18_mrs_v2 | INFO | Peak MRS v2: layer_10 = 1.0662
+2026-05-27 22:12:32,970 | 18_mrs_v2 | INFO | Summary written to /Users/rono/Projects/MI-Moral-GRADE/results/qwen2_5_1_5b_instruct/mrs_v2_causal_routing/summaries

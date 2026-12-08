@@ -1,0 +1,2 @@
+2026-05-13 17:56:04,151 | 07_ablation | INFO | Log file: /Users/rono/Projects/MI-Moral-GRADE/experiment_logs/07_ablation_20260513_122604.log
+2026-05-13 17:56:07,713 | 07_ablation | INFO | Target layers for ablation: [0, 1, 2, 3, 4, 5, 6]

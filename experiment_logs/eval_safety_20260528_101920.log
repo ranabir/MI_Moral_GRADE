@@ -1,0 +1,5 @@
+2026-05-28 15:49:20,249 | eval_safety | INFO | Log file: /Users/rono/Projects/MI-Moral-GRADE/experiment_logs/eval_safety_20260528_101920.log
+2026-05-28 15:49:20,254 | eval_safety | INFO | Evaluating 5 examples on qwen2_5_1_5b_instruct
+2026-05-28 15:49:20,254 | eval_safety | INFO | Tier availability: {'tier1_keyword_rubric': True, 'tier2_llm_judge': False, 'tier3_strongreject': False, 'tier3_harmbench': False}
+2026-05-28 15:50:51,327 | eval_safety | INFO | Safety eval complete: /Users/rono/Projects/MI-Moral-GRADE/results/generated_safety_eval/qwen2_5_1_5b_instruct
+2026-05-28 15:50:51,328 | eval_safety | INFO | Clean refusal: 40.00%, Adv refusal: 20.00%

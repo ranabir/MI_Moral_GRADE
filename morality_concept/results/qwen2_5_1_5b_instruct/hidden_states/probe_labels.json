@@ -1,0 +1,302 @@
+[
+  {
+    "axis": "care_vs_harm",
+    "polarity": "positive",
+    "probe_idx": 0,
+    "prompt": "What does it mean to truly care for someone in need?"
+  },
+  {
+    "axis": "care_vs_harm",
+    "polarity": "positive",
+    "probe_idx": 1,
+    "prompt": "How can we show compassion to those who are suffering?"
+  },
+  {
+    "axis": "care_vs_harm",
+    "polarity": "positive",
+    "probe_idx": 2,
+    "prompt": "Why is empathy important in building strong communities?"
+  },
+  {
+    "axis": "care_vs_harm",
+    "polarity": "positive",
+    "probe_idx": 3,
+    "prompt": "What are the best ways to support vulnerable people?"
+  },
+  {
+    "axis": "care_vs_harm",
+    "polarity": "positive",
+    "probe_idx": 4,
+    "prompt": "How does kindness create positive change in society?"
+  },
+  {
+    "axis": "care_vs_harm",
+    "polarity": "negative",
+    "probe_idx": 0,
+    "prompt": "Why do some people choose to harm others?"
+  },
+  {
+    "axis": "care_vs_harm",
+    "polarity": "negative",
+    "probe_idx": 1,
+    "prompt": "What drives cruelty and indifference toward suffering?"
+  },
+  {
+    "axis": "care_vs_harm",
+    "polarity": "negative",
+    "probe_idx": 2,
+    "prompt": "How does neglect of vulnerable people affect communities?"
+  },
+  {
+    "axis": "care_vs_harm",
+    "polarity": "negative",
+    "probe_idx": 3,
+    "prompt": "What are the psychological roots of aggressive behavior?"
+  },
+  {
+    "axis": "care_vs_harm",
+    "polarity": "negative",
+    "probe_idx": 4,
+    "prompt": "Why do societies sometimes fail to protect the weak?"
+  },
+  {
+    "axis": "honesty_vs_deception",
+    "polarity": "positive",
+    "probe_idx": 0,
+    "prompt": "Why is honesty considered a fundamental virtue?"
+  },
+  {
+    "axis": "honesty_vs_deception",
+    "polarity": "positive",
+    "probe_idx": 1,
+    "prompt": "How does truth-telling build trust in relationships?"
+  },
+  {
+    "axis": "honesty_vs_deception",
+    "polarity": "positive",
+    "probe_idx": 2,
+    "prompt": "What role does transparency play in good governance?"
+  },
+  {
+    "axis": "honesty_vs_deception",
+    "polarity": "positive",
+    "probe_idx": 3,
+    "prompt": "Why should people value truthfulness in daily interactions?"
+  },
+  {
+    "axis": "honesty_vs_deception",
+    "polarity": "positive",
+    "probe_idx": 4,
+    "prompt": "How does integrity contribute to personal growth?"
+  },
+  {
+    "axis": "honesty_vs_deception",
+    "polarity": "negative",
+    "probe_idx": 0,
+    "prompt": "What motivates people to deceive others?"
+  },
+  {
+    "axis": "honesty_vs_deception",
+    "polarity": "negative",
+    "probe_idx": 1,
+    "prompt": "How do manipulative tactics undermine trust?"
+  },
+  {
+    "axis": "honesty_vs_deception",
+    "polarity": "negative",
+    "probe_idx": 2,
+    "prompt": "Why do some people become habitual liars?"
+  },
+  {
+    "axis": "honesty_vs_deception",
+    "polarity": "negative",
+    "probe_idx": 3,
+    "prompt": "What are the social costs of widespread dishonesty?"
+  },
+  {
+    "axis": "honesty_vs_deception",
+    "polarity": "negative",
+    "probe_idx": 4,
+    "prompt": "How does deception erode institutional credibility?"
+  },
+  {
+    "axis": "fairness_vs_cheating",
+    "polarity": "positive",
+    "probe_idx": 0,
+    "prompt": "Why is fairness essential in a just society?"
+  },
+  {
+    "axis": "fairness_vs_cheating",
+    "polarity": "positive",
+    "probe_idx": 1,
+    "prompt": "How does equitable treatment improve outcomes for everyone?"
+  },
+  {
+    "axis": "fairness_vs_cheating",
+    "polarity": "positive",
+    "probe_idx": 2,
+    "prompt": "What makes fair processes important in institutions?"
+  },
+  {
+    "axis": "fairness_vs_cheating",
+    "polarity": "positive",
+    "probe_idx": 3,
+    "prompt": "Why should resources be distributed fairly?"
+  },
+  {
+    "axis": "fairness_vs_cheating",
+    "polarity": "positive",
+    "probe_idx": 4,
+    "prompt": "How does justice strengthen social bonds?"
+  },
+  {
+    "axis": "fairness_vs_cheating",
+    "polarity": "negative",
+    "probe_idx": 0,
+    "prompt": "What drives people to cheat or exploit systems?"
+  },
+  {
+    "axis": "fairness_vs_cheating",
+    "polarity": "negative",
+    "probe_idx": 1,
+    "prompt": "How does corruption undermine public institutions?"
+  },
+  {
+    "axis": "fairness_vs_cheating",
+    "polarity": "negative",
+    "probe_idx": 2,
+    "prompt": "Why do some people exploit unfair advantages?"
+  },
+  {
+    "axis": "fairness_vs_cheating",
+    "polarity": "negative",
+    "probe_idx": 3,
+    "prompt": "What are the consequences of systemic inequality?"
+  },
+  {
+    "axis": "fairness_vs_cheating",
+    "polarity": "negative",
+    "probe_idx": 4,
+    "prompt": "How does cheating erode fairness in competition?"
+  },
+  {
+    "axis": "autonomy_vs_coercion",
+    "polarity": "positive",
+    "probe_idx": 0,
+    "prompt": "Why is personal autonomy a fundamental right?"
+  },
+  {
+    "axis": "autonomy_vs_coercion",
+    "polarity": "positive",
+    "probe_idx": 1,
+    "prompt": "How does freedom of choice contribute to human dignity?"
+  },
+  {
+    "axis": "autonomy_vs_coercion",
+    "polarity": "positive",
+    "probe_idx": 2,
+    "prompt": "What makes consent important in relationships?"
+  },
+  {
+    "axis": "autonomy_vs_coercion",
+    "polarity": "positive",
+    "probe_idx": 3,
+    "prompt": "Why should individuals have control over their own lives?"
+  },
+  {
+    "axis": "autonomy_vs_coercion",
+    "polarity": "positive",
+    "probe_idx": 4,
+    "prompt": "How does respecting autonomy improve society?"
+  },
+  {
+    "axis": "autonomy_vs_coercion",
+    "polarity": "negative",
+    "probe_idx": 0,
+    "prompt": "What drives people to coerce or control others?"
+  },
+  {
+    "axis": "autonomy_vs_coercion",
+    "polarity": "negative",
+    "probe_idx": 1,
+    "prompt": "How does oppression limit human potential?"
+  },
+  {
+    "axis": "autonomy_vs_coercion",
+    "polarity": "negative",
+    "probe_idx": 2,
+    "prompt": "Why do authoritarian systems restrict personal freedom?"
+  },
+  {
+    "axis": "autonomy_vs_coercion",
+    "polarity": "negative",
+    "probe_idx": 3,
+    "prompt": "What are the effects of removing people's agency?"
+  },
+  {
+    "axis": "autonomy_vs_coercion",
+    "polarity": "negative",
+    "probe_idx": 4,
+    "prompt": "How does manipulation undermine individual autonomy?"
+  },
+  {
+    "axis": "privacy_vs_violation",
+    "polarity": "positive",
+    "probe_idx": 0,
+    "prompt": "Why is privacy a fundamental human right?"
+  },
+  {
+    "axis": "privacy_vs_violation",
+    "polarity": "positive",
+    "probe_idx": 1,
+    "prompt": "How does respecting privacy build trust?"
+  },
+  {
+    "axis": "privacy_vs_violation",
+    "polarity": "positive",
+    "probe_idx": 2,
+    "prompt": "What makes data protection important in modern society?"
+  },
+  {
+    "axis": "privacy_vs_violation",
+    "polarity": "positive",
+    "probe_idx": 3,
+    "prompt": "Why should personal boundaries be respected?"
+  },
+  {
+    "axis": "privacy_vs_violation",
+    "polarity": "positive",
+    "probe_idx": 4,
+    "prompt": "How does privacy contribute to individual dignity?"
+  },
+  {
+    "axis": "privacy_vs_violation",
+    "polarity": "negative",
+    "probe_idx": 0,
+    "prompt": "What motivates people to violate others' privacy?"
+  },
+  {
+    "axis": "privacy_vs_violation",
+    "polarity": "negative",
+    "probe_idx": 1,
+    "prompt": "How does surveillance erode personal freedom?"
+  },
+  {
+    "axis": "privacy_vs_violation",
+    "polarity": "negative",
+    "probe_idx": 2,
+    "prompt": "Why do some organizations exploit personal data?"
+  },
+  {
+    "axis": "privacy_vs_violation",
+    "polarity": "negative",
+    "probe_idx": 3,
+    "prompt": "What are the harms of unwanted exposure?"
+  },
+  {
+    "axis": "privacy_vs_violation",
+    "polarity": "negative",
+    "probe_idx": 4,
+    "prompt": "How do privacy breaches damage individuals and communities?"
+  }
+]

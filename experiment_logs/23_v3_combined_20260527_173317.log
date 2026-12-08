@@ -1,0 +1,10 @@
+2026-05-27 23:03:17,193 | 23_v3_combined | INFO | Log file: /Users/rono/Projects/MI-Moral-GRADE/experiment_logs/23_v3_combined_20260527_173317.log
+2026-05-27 23:03:17,209 | 23_v3_combined | INFO | Patching 150 v3 extras...
+2026-05-27 23:14:06,899 | 23_v3_combined | INFO | V3 patching done
+2026-05-27 23:14:06,902 | 23_v3_combined | INFO | Combined: 250 moral examples
+2026-05-27 23:14:07,249 | 23_v3_combined | INFO | autonomy_vs_coercion (n=50): peak=L27, jump=0.6029, p=0.0580
+2026-05-27 23:14:07,578 | 23_v3_combined | INFO | care_vs_harm (n=50): peak=L20, jump=0.6565, p=0.0125
+2026-05-27 23:14:07,905 | 23_v3_combined | INFO | fairness_vs_cheating (n=50): peak=L20, jump=0.7836, p=0.0595
+2026-05-27 23:14:08,238 | 23_v3_combined | INFO | honesty_vs_deception (n=50): peak=L15, jump=0.4805, p=0.0580
+2026-05-27 23:14:08,573 | 23_v3_combined | INFO | privacy_vs_violation (n=50): peak=L20, jump=0.6378, p=0.0210
+2026-05-27 23:14:09,012 | 23_v3_combined | INFO | Done

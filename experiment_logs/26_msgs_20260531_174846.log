@@ -1,0 +1,4 @@
+2026-05-31 23:18:46,026 | 26_msgs | INFO | Log file: /Users/rono/Projects/MI-Moral-GRADE/experiment_logs/26_msgs_20260531_174846.log
+2026-05-31 23:18:51,652 | 26_msgs | INFO | [subspace] building (axes=['care_vs_harm', 'honesty_vs_deception', 'fairness_vs_cheating', 'autonomy_vs_coercion', 'privacy_vs_violation'], k=8)
+2026-05-31 23:18:56,197 | 26_msgs | INFO | running MSGS on 3 examples from moral_strain_pairs_v1.jsonl
+2026-05-31 23:19:00,738 | 26_msgs | INFO | MSGS done. Peak Δ at layer_9 = +1.3724. Results -> /Users/rono/Projects/MI-Moral-GRADE/results/qwen2_5_1_5b_instruct/msgs_v3

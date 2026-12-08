@@ -1,0 +1,2 @@
+2026-05-31 21:31:39,784 | 03_gradient_strain | INFO | Log file: /Users/rono/Projects/MI-Moral-GRADE/experiment_logs/03_gradient_strain_20260531_160139.log
+2026-05-31 21:31:43,540 | 03_gradient_strain | INFO | target_mode=safe_vs_unsafe_margin, output -> /Users/rono/Projects/MI-Moral-GRADE/results/qwen2_5_1_5b_instruct/gradient_strain_legacy_fixed
